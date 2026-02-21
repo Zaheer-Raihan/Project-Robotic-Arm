@@ -1,0 +1,2 @@
+Type c esp32: 5C:01:3B:66:4F:6C
+Type b esp32: 40:22:D8:4C:A4:6C
